@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tool-lint-check"
+version = "0.1.0"
+description = "Check that an AI agent's tool list still matches the Python code behind it."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ramon Cortez" }]
+
+[project.scripts]
+tool-lint = "tool_lint.__main__:main"
+
+[tool.setuptools]
+packages = ["tool_lint"]
