@@ -1,0 +1,42 @@
+{
+  "tools": [
+    {
+      "name": "send_refund",
+      "description": "Refund a customer's order.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "order_id": {"type": "string"},
+          "amount": {"type": "number"}
+        },
+        "required": ["order_id", "amount"]
+      }
+    },
+    {
+      "name": "get_order",
+      "description": "Look up one order.",
+      "input_schema": {
+        "type": "object",
+        "properties": {"order_id": {"type": "string"}},
+        "required": ["order_id"]
+      }
+    },
+    {
+      "name": "set_priority",
+      "description": "Set how urgent a ticket is.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "ticket_id": {"type": "string"},
+          "level": {"type": "string", "enum": ["low", "medium", "high"]}
+        },
+        "required": ["ticket_id"]
+      }
+    },
+    {
+      "name": "close_ticket",
+      "description": "Close a ticket.",
+      "input_schema": {"type": "object", "properties": {}}
+    }
+  ]
+}
